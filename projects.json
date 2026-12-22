@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Trailhead",
+    "category": "Hiking maps",
+    "description": "Plan a walk along real footpaths, check the climb and estimated time, then save the map for when you lose signal.",
+    "image": "trailhead.jpg",
+    "alt": "A walking route around Glenridding in the Lake District",
+    "url": "https://yuzhoutian.github.io/Trailhead/",
+    "button": "Open Trailhead",
+    "source": "https://github.com/YuzhouTian/Trailhead"
+  },
+  {
+    "name": "Open Book",
+    "category": "Browser extension",
+    "description": "Read Simplified or Traditional Chinese on the web. Pinyin hints adapt to your level. Hover over a character for its pronunciation and an offline English definition.",
+    "image": "reading.svg",
+    "alt": "Pinyin above the last two characters of 我喜欢阅读, meaning I love reading",
+    "url": "https://github.com/YuzhouTian/Open-Book#install-or-update-in-chrome",
+    "button": "Get Open Book",
+    "source": "https://github.com/YuzhouTian/Open-Book"
+  },
+  {
+    "name": "Should I Move House?",
+    "category": "Personal finance",
+    "description": "Compare your finances over time if you stay or move. The calculator accounts for mortgage rates, stamp duty, early repayment charges and running costs.",
+    "image": "house.svg",
+    "alt": "Two houses representing the choice to stay or move",
+    "status": "Prototype"
+  }
+]

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuzhou Tian — Projects</title>
+<meta name="description" content="A collection of tools by Yuzhou Tian for planning walks, reading Chinese and comparing the cost of moving house.">
+<link rel="canonical" href="@base">
+<meta property="og:title" content="Yuzhou Tian — Small tools, no strings attached.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="@base">
+<meta property="og:image" content="@baseshare.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+<script>
+try { document.documentElement.dataset.theme = localStorage.theme || '' } catch {}
+</script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top"><img alt="" src="icon.svg" width="30" height="30">Yuzhou Tian</a>
+  <nav><a href="#projects">Projects</a><a href="#about">About</a><a href="https://github.com/YuzhouTian">GitHub ↗</a>
+    <button hidden aria-label="Dark mode" title="Toggle dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <svg class="map" viewBox="0 0 440 320" aria-hidden="true" fill="none">
+      <defs><path id="ring" d="M-181 -42C-140 -97 -80 -80 -36 -124S34 -166 95 -127S120 -52 173 2S165 111 85 119S6 153 -68 121S-155 111 -186 69S-217 6 -181 -42Z"/></defs>
+      <g transform="translate(225 160)" stroke="currentColor">
+        <use href="#ring" transform="scale(1.24)"/><use href="#ring" transform="scale(1.12)"/>
+        <use href="#ring"/><use href="#ring" transform="translate(5 -3) scale(.88)"/>
+        <use href="#ring" transform="translate(10 -6) scale(.76)"/><use href="#ring" transform="translate(15 -9) scale(.64)"/>
+        <use href="#ring" transform="translate(20 -12) scale(.52)"/><use href="#ring" transform="translate(25 -15) scale(.40)"/>
+        <use href="#ring" transform="translate(30 -18) scale(.28)"/><use href="#ring" transform="translate(35 -21) scale(.16)"/>
+      </g>
+      <path stroke="var(--green)" stroke-dasharray="4 4" stroke-width="2" d="M76 243Q84 212 143 208T179 171T210 158T261 139"/>
+      <circle cx="76" cy="243" r="5" fill="var(--green)"/>
+      <path fill="var(--ink)" d="M253 141l8-14 8 14Z"/>
+      <text x="276" y="141" fill="var(--ink)" font-family="monospace" font-size="12">919 m</text>
+    </svg>
+    <h1>Small tools,<br><em>no strings</em> attached.</h1>
+    <p>I’m Yuzhou. I build tools for everyday decisions,<br> from planning a hike to picking up a new language.</p>
+  </div>
+  <section id="projects">
+    <h2 class="meta">Selected projects <span>(@count)</span></h2>
+    @cards
+  </section>
+  <section id="about">
+    <h2 class="meta">About me</h2>
+    <p>I’m Yuzhou Tian. My projects start with something I want to do myself, like following a trail without phone signal or reading an article in Chinese without constantly switching tabs.</p>
+    <a href="https://github.com/YuzhouTian">Find me on GitHub ↗</a>
+  </section>
+</main>
+<footer><span>© 2026 Yuzhou Tian</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const toggle = document.querySelector('button')
+const root = document.documentElement
+const system = matchMedia('(prefers-color-scheme: dark)')
+const dark = () => root.dataset.theme ? root.dataset.theme === 'dark' : system.matches
+const sync = () => toggle.setAttribute('aria-pressed', String(dark()))
+toggle.hidden = false
+toggle.onclick = () => {
+  root.dataset.theme = dark() ? 'light' : 'dark'
+  sync()
+  try { localStorage.theme = root.dataset.theme } catch {}
+}
+system.addEventListener('change', sync)
+sync()
+</script>
+</body>
+</html>
